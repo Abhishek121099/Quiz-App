@@ -5,12 +5,15 @@ A beautiful and interactive educational quiz application built with React. Test 
 ## Features
 
 - 🎯 **Multiple Categories**: Choose from 7 different quiz categories
+- 🎲 **Random Question Selection**: Each quiz randomly selects 10 questions from a pool of 30+ questions per category
 - 👤 **Personalized Experience**: Enter your name for a customized quiz experience
 - ⏱️ **Timer**: Each question has a 30-second timer
 - 📊 **Score Tracking**: Your scores are automatically saved to localStorage
+- 📜 **Quiz History**: View all your past quiz scores with filtering and sorting options
+- 🍔 **Hamburger Menu**: Easy access to history and user switching
 - 🎉 **Celebration Animation**: Special celebration animation for scores above 80%
 - 📱 **Responsive Design**: Works beautifully on all devices
-- 🎨 **Modern UI**: Beautiful gradient backgrounds and smooth animations
+- 🎨 **Modern UI**: Beautiful purple gradient backgrounds with hexagonal question design
 
 ## Categories
 
@@ -47,8 +50,9 @@ npm start
 ## Score System
 
 - Scores are automatically saved to your browser's localStorage
-- Each category has 10 questions
+- Each quiz randomly selects 10 questions from 30+ questions per category
 - Celebration animation appears for scores of 80% or higher
+- View your complete quiz history with filtering and sorting
 - You can retry any quiz or explore new categories
 
 ## Technologies Used
@@ -67,9 +71,11 @@ src/
 │   ├── CategorySelection.js
 │   ├── Quiz.js
 │   ├── Results.js
-│   └── Celebration.js
+│   ├── Celebration.js
+│   ├── HamburgerMenu.js
+│   └── History.js
 ├── data/
-│   └── quizData.js
+│   └── quizData.js (210+ questions across 7 categories)
 ├── utils/
 │   └── storage.js
 ├── App.js
